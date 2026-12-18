@@ -2,6 +2,12 @@
 
 Campus chat for **Southern Delta University** — Kotlin Jetpack Compose UI with a Java demo store. Same student flow as the [web app](https://sdu-connect.vercel.app): onboarding, Gmail login, faculty setup, Campus / Messages / Profile.
 
+## Download
+
+**[sdu-connect.apk](https://github.com/empiretechlabs/sdu-connect-testapp/releases/latest/download/sdu-connect.apk)** · [All releases](https://github.com/empiretechlabs/sdu-connect-testapp/releases)
+
+Install on Android 8+ (API 26). Allow installs from the browser if prompted. Demo login: any `@gmail.com` + any password.
+
 ## Features (demo mode)
 
 - Onboarding carousel and Gmail-style auth (offline; no backend required)
